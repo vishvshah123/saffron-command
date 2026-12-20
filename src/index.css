@@ -1,0 +1,56 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --sc-forest: #123D28;
+    --sc-deep: #174B32;
+    --sc-olive: #87A844;
+    --sc-pale: #EAF2D9;
+    --sc-bg: #F7F8F5;
+    --sc-surface: #FFFFFF;
+    --sc-border: #D9E0D5;
+    --sc-ink: #18221D;
+    --sc-muted: #526058;
+    --sc-red: #B42318;
+    --sc-red-bg: #FEF3F2;
+    --sc-red-border: #FECDCA;
+    --sc-amber: #B54708;
+    --sc-amber-bg: #FFFAEB;
+    --sc-amber-border: #FEDF89;
+  }
+
+  html,
+  body {
+    font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+    background-color: #F7F8F5;
+    color: #18221D;
+    font-feature-settings: "cv02", "cv03", "cv04", "cv11";
+  }
+
+  h1, h2, h3, .font-display {
+    font-family: 'Manrope', 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+  }
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+/* Crisp enterprise scrollbars */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: #F7F8F5;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #C7D1C2;
+  border-radius: 3px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #87A844;
+}
